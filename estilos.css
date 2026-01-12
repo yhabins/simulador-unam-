@@ -1,0 +1,99 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.examen-container {
+  background-color: #fff;
+  width: 90%;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+h2 {
+  text-align: center;
+  color: #003366;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 15px;
+  width: 80px;
+  height: auto;
+}
+
+#contador {
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+#temporizador {
+  font-weight: bold;
+  color: #a80000;
+  margin-bottom: 15px;
+}
+
+#pregunta {
+  font-size: 18px;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+#opciones button {
+  width: 100%;
+  background-color: #003366;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 0;
+  margin: 8px 0;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#opciones button:hover {
+  background-color: #0055a5;
+}
+
+#resultado {
+  font-size: 16px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#resultado.correcto { color: green; }
+#resultado.incorrecto { color: red; }
+
+#siguiente {
+  background-color: #008000;
+  width: 50%;
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#siguiente:hover { background-color: #00b000; }
+
+div#opciones {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
